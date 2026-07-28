@@ -1,0 +1,17 @@
+{
+  "2928680886": {
+    "acc_number": "2928680886",
+    "name": "dare stpehn",
+    "pin": "2580",
+    "acc_type": "Savings",
+    "balance": 1.0,
+    "history": [
+      {
+        "timestamp": "2026-07-28 17:50:35",
+        "description": "Opening Deposit",
+        "amount": 1.0,
+        "balance_after": 1.0
+      }
+    ]
+  }
+}
